@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DNA Sequence Analyzer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🧬 DNA Sequence Analyzer</h1>
+
+        <p class="subtitle">
+            Enter a DNA sequence using only A, T, G and C.
+        </p>
+
+        <textarea
+            id="dnaInput"
+            placeholder="Example:
+ATGCGATTAACCGGATCGATCGAT"
+        ></textarea>
+
+        <button id="analyzeBtn">
+            Analyze DNA
+        </button>
+
+        <div id="results">
+
+            <h2>Analysis Results</h2>
+
+            <div class="result-card">
+
+                <div class="result-row">
+                    <span>DNA Valid</span>
+                    <span id="valid"></span>
+                </div>
+
+                <div class="result-row">
+                    <span>DNA Length</span>
+                    <span id="length"></span>
+                </div>
+
+                <div class="result-row">
+                    <span>A Count</span>
+                    <span id="aCount"></span>
+                </div>
+
+                <div class="result-row">
+                    <span>T Count</span>
+                    <span id="tCount"></span>
+                </div>
+
+                <div class="result-row">
+                    <span>G Count</span>
+                    <span id="gCount"></span>
+                </div>
+
+                <div class="result-row">
+                    <span>C Count</span>
+                    <span id="cCount"></span>
+                </div>
+
+                <div class="result-row">
+                    <span>GC Content</span>
+                    <span id="gc"></span>
+                </div>
+
+                <div class="result-row">
+                    <span>AT Content</span>
+                    <span id="at"></span>
+                </div>
+
+            </div>
+
+            <div class="sequence-box">
+
+                <h3>RNA Sequence</h3>
+
+                <p id="rna"></p>
+
+            </div>
+
+            <div class="sequence-box">
+
+                <h3>Reverse Complement</h3>
+
+                <p id="reverse"></p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
